@@ -1,0 +1,116 @@
+
+.login-wrapper {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(248, 250, 252, 0.8), rgba(248, 250, 252, 0.8)), 
+                url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Wheat_field_in_Madhya_Pradesh_India.jpg/1200px-Wheat_field_in_Madhya_Pradesh_India.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+.form-box {
+    width: 400px;
+    height: 600px; 
+    position: relative;
+    background: var(--surface-white);
+    border-radius: 16px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border-color);
+    overflow: hidden; 
+    padding-top: 20px;
+}
+
+.button-box {
+    width: 240px;
+    margin: 10px auto 30px;
+    position: relative;
+    background: #f1f5f9;
+    border-radius: 30px;
+    display: flex;
+}
+
+.toggle-btn {
+    padding: 12px 0;
+    width: 120px;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    outline: none;
+    position: relative;
+    font-weight: 600;
+    z-index: 2;
+    color: var(--text-main);
+    transition: color 0.4s;
+}
+
+#btn {
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 120px;
+    height: 100%;
+    background: var(--primary-green);
+    border-radius: 30px;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.forms-container {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.input-group {
+    position: absolute;
+    width: 320px;
+    transition: all 0.4s ease-in-out;
+}
+
+#login { left: 40px; }
+#register { left: 450px; }
+
+.input-field {
+    width: 100%;
+    padding: 12px 16px;
+    margin: 8px 0;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: #f8fafc;
+    color: var(--text-main);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary-green);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.submit-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+.Social-icons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.Social-icons i {
+    width: 40px; height: 40px;
+    line-height: 40px;
+    background: #f1f5f9;
+    border-radius: 50%;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}

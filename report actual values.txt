@@ -1,0 +1,170 @@
+1️⃣ 1-3.png
+
+From the Cropnuts “Soil Analysis” report:
+
+pH (H₂O): 5.96
+
+Phosphorus (P): 23.9 ppm
+
+Potassium (K): 251 ppm
+
+Nitrogen (N): Not reported
+
+2️⃣ Amrit-Mitti-Soil-Analysis-report-in-detail-1-2048.webp
+
+From the Ashwamedh Engineers report:
+
+Available Nitrogen (N): 542 kg/ha
+
+Available Phosphorus (P): 144 kg/ha
+
+Available Potassium (K): 3147 kg/ha
+
+pH: Not reported
+
+
+5️⃣ soil-analysis-report.jpg
+
+(A & L Western Agricultural Laboratories)
+
+Sample 130-1
+
+pH: 4.7
+
+Phosphorus (P1): 23 ppm
+
+Potassium (K): 110 ppm
+
+Nitrogen (N): 5 ppm
+
+Sample 130-2
+
+pH: 4.6
+
+Phosphorus (P1): 27 ppm
+
+Potassium (K): 41 ppm
+
+Nitrogen (N): 3 ppm
+
+Sample 12-1
+
+pH: 5.2
+
+Phosphorus (P1): 12 ppm
+
+Potassium (K): 64 ppm
+
+Nitrogen (N): 2 ppm
+
+Sample 12-2
+
+pH: 5.3
+
+Phosphorus (P1): 8 ppm
+
+Potassium (K): 29 ppm
+
+Nitrogen (N): 2 ppm
+
+6️⃣ Soil-Report.jpg
+
+(Virginia Tech Soil Test Report)
+
+pH: 6.5
+
+Phosphorus (P): 215 lb/A
+
+Potassium (K): 199 lb/A
+
+Nitrogen (N): Not reported
+
+7️⃣ Soil-sample-report-AL-Labs-800.png
+
+(A & L Canada Laboratories Inc.)
+
+Sample 1
+
+pH: 6.5
+
+Phosphorus (P): 7 ppm
+
+Potassium (K): 161 ppm
+
+Nitrogen (N): 112 lb/ac
+
+Sample 2
+
+pH: 7.7
+
+Phosphorus (P): 6 ppm
+
+Potassium (K): 170 ppm
+
+Nitrogen (N): 70 lb/ac
+
+Sample 3
+
+pH: 7.1
+
+Phosphorus (P): 7 ppm
+
+Potassium (K): 117 ppm
+
+Nitrogen (N): 83 lb/ac
+
+Sample 4
+
+pH: 6.7
+
+Phosphorus (P): 7 ppm
+
+Potassium (K): 217 ppm
+
+Nitrogen (N): 268 lb/ac
+
+8️⃣ Soil-Test.png
+
+(Midwest Laboratories Inc.)
+
+Sample 48175
+
+pH: 5.7
+
+Phosphorus (Bray P1): 58 ppm
+
+Potassium (K): 320 ppm
+
+Nitrogen (NO₃-N): 49 ppm
+
+Sample 48176
+
+pH: 6.6
+
+Phosphorus (Bray P1): 12 ppm
+
+Potassium (K): 86 ppm
+
+Nitrogen (NO₃-N): 64 ppm
+
+9️⃣ Soiltest162da5cde6b9cf.webp
+
+(PennState Extension example)
+
+pH: 5.9
+
+Phosphorus (P): 31 ppm
+
+Potassium (K): 82 ppm
+
+Nitrogen (N): Not reported
+
+✅ Reports Related to NCDA Labs
+
+The following files are from NCDA & CS Agronomic Division:
+
+soil report example.png
+
+sample-soiltest-report-NCDA.jpg
+
+Both clearly show NCDA & CS Agronomic Division header.
